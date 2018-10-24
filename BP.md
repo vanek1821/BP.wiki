@@ -7,5 +7,5 @@ Bude potřeba s Danem projet výstup z mého parseru, jestli odpovídá skutečn
 Začátek programování.
 Vytvořil jsem jednoduchou třídu Feature, která má odkazy na své "děti a rodiče". Zatím cpu vše do listů a hashmap, ale pravděpodobně by to šlo jednodušeji.
 Řeším problém s vytáhnutím správných řetězců ze souboru configurator.xtext. Řešením jsou regulární výrazy.
-#24.říjen
+# 24.říjen
 Pomocí regulárních výrazů jsem schopen z textu vytáhnout názvy featur, které začínám cpát do struktury. Zamyslím se, jestli je předpřipravená struktura vhodná.
