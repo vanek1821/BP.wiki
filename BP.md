@@ -13,15 +13,15 @@ Pomocí regulárních výrazů jsem schopen z textu vytáhnout názvy featur, kt
 Struktura zvolená pro rozřazení featur se zatím zdá vhodná. Snažím se z podřádků vytáhnout názvy featur, které patří k nadřazené featuře.
 # 29. říjen
 Řeším s Němci licenci pro Pure::Variants. Licence by měla být k dispozici, ale je třeba kontaktovat Michaela Wolffa o jejím poskytnutí. Nedaří se mi vyparsovat názvy podřazených featur
-#31. říjen
+# 31. říjen
 Pro jednodušší rozparsování podŕazených featur si přidávám všechny podŕazené textové řádky jako list stringů ke každé předem nalezené featuře
-#2. listopad
+# 2. listopad
 Nalezl jsem problém, kde v gramatice nejsou všechny featury popsány stejně. Některé začínají malými, některé velkými písmeny, některé mají před sebou značení, zda jsou povinné, nejsou povinné apod. Tyto příznaky bude v budoucnu potřeba řešit s Danem, kvůli typu featury.
-#5. listopad
+# 5. listopad
 Nedaří se mi vyparsovat
-#7. listopad
+# 7. listopad
 Nedaří se mi vyparsovat
-#9. listopad
+# 9. listopad
 Zkouším splitovat řetězce na základě konkrétních znaků a vytáhnout název featury. Featura se zdá být jako první alfanumerický název v řetězci. Tyto featury budu přidávat do hashmapy, pokud v ní ještě nejsou.
 #16. listopad
 Sehnal jsem Wolffa. PV je k dispozici v eclipse bundelu ProgrammingPV, licence ale není součástí. Některé by měl mít Tobias Dentler. Kontaktuji ho.
