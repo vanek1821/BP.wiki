@@ -23,12 +23,12 @@ Nedaří se mi vyparsovat
 Nedaří se mi vyparsovat
 # 9. listopad
 Zkouším splitovat řetězce na základě konkrétních znaků a vytáhnout název featury. Featura se zdá být jako první alfanumerický název v řetězci. Tyto featury budu přidávat do hashmapy, pokud v ní ještě nejsou.
-#16. listopad
+# 16. listopad
 Sehnal jsem Wolffa. PV je k dispozici v eclipse bundelu ProgrammingPV, licence ale není součástí. Některé by měl mít Tobias Dentler. Kontaktuji ho.
-#19. listopad
+# 19. listopad
 Na dobu vypracování BP jsem dostal licenci na Pure::Variants. Zkusil jsem spustit a vytvořit projekt, vše se zdá v pořádku. Až bude potřeba, zjistím, v jakém formátu naimportuji do PV svůj feature strom. 
 Podařilo se mi vyparsovat názvy featur do struktury. Při přidávání do hashmapy však aplikace padá na ConcurrentModificationException, když přidávám featury, které ještě v hashmapě nejsou při jejím iterování. Nelze iterovat přes mapu a zároveň do ní něco přidávat.
-#21. listopad
+# 21. listopad
 Soubor přestávám číst stylem - 1. průchod načtení hlavních featur, 2. průchod přidávání vedlejších featur na hlavní featury... Načítám řádek po řádku a ze všech vytvářím featury a přidávám do hashmapy pokud ještě v hashmapě nejsou.. Narážím na problém s mezerami, před názvy některých featur. Při druhém čtení featury přidávám jako potomky a rodiče. Zdá se funkční. Bude potřeba kontrola
-#23. listopad
+# 23. listopad
 Procházím kód a snažím se ho zjednodušit a zpřehlednít. Dělení a osekání řetězců rozděluji do metod a snažím se zbavit duplicitního kódu. Snažím se "lidsky" zkontrolovat, zda všechny featury a subfeatury jsou tam kde mají být a skutečně existují. Bude potřeba se sejít s Danem a vyřešit závislosti featur na základě znaků před nimi a za nimi. Bude je potřeba také vyparsovat a přidat featurám příznaky.
