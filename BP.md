@@ -32,3 +32,5 @@ Podařilo se mi vyparsovat názvy featur do struktury. Při přidávání do has
 Soubor přestávám číst stylem - 1. průchod načtení hlavních featur, 2. průchod přidávání vedlejších featur na hlavní featury... Načítám řádek po řádku a ze všech vytvářím featury a přidávám do hashmapy pokud ještě v hashmapě nejsou.. Narážím na problém s mezerami, před názvy některých featur. Při druhém čtení featury přidávám jako potomky a rodiče. Zdá se funkční. Bude potřeba kontrola
 # 23. listopad
 Procházím kód a snažím se ho zjednodušit a zpřehlednít. Dělení a osekání řetězců rozděluji do metod a snažím se zbavit duplicitního kódu. Snažím se "lidsky" zkontrolovat, zda všechny featury a subfeatury jsou tam kde mají být a skutečně existují. Bude potřeba se sejít s Danem a vyřešit závislosti featur na základě znaků před nimi a za nimi. Bude je potřeba také vyparsovat a přidat featurám příznaky.
+# 7. Prosince
+Dnes si začínám připravovat první dva body vypracování PRJ5 dle zadání své BP. Budou to body o seznámení a analýze. 
